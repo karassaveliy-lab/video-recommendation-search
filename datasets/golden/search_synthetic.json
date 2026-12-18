@@ -1,0 +1,335 @@
+[
+  {
+    "query": "Куда повести девушку на свидание?",
+    "category": "food",
+    "concepts": [
+      "date",
+      "restaurant"
+    ],
+    "relevance": {
+      "demo-001": 3,
+      "demo-004": 2,
+      "demo-007": 2,
+      "demo-016": 1
+    }
+  },
+  {
+    "query": "Компьютер на Ryzen",
+    "category": "technology",
+    "concepts": [
+      "computer",
+      "ryzen"
+    ],
+    "relevance": {
+      "demo-010": 3,
+      "demo-011": 1
+    }
+  },
+  {
+    "query": "Ryzen",
+    "category": "technology",
+    "concepts": [
+      "ryzen"
+    ],
+    "relevance": {
+      "demo-010": 3
+    }
+  },
+  {
+    "query": "Фитнес",
+    "category": "sport",
+    "concepts": [
+      "fitness"
+    ],
+    "relevance": {
+      "demo-008": 3,
+      "demo-009": 3
+    }
+  },
+  {
+    "query": "Выставка",
+    "category": "culture",
+    "concepts": [
+      "art"
+    ],
+    "relevance": {
+      "demo-006": 2,
+      "demo-007": 3
+    }
+  },
+  {
+    "query": "Свидание",
+    "category": "food",
+    "concepts": [
+      "date"
+    ],
+    "relevance": {
+      "demo-001": 3,
+      "demo-004": 3,
+      "demo-007": 2,
+      "demo-016": 2
+    }
+  },
+  {
+    "query": "Романтический ресторан",
+    "category": "food",
+    "concepts": [
+      "restaurant",
+      "date"
+    ],
+    "relevance": {
+      "demo-001": 3,
+      "demo-003": 1
+    }
+  },
+  {
+    "query": "Где выпить кофе",
+    "category": "food",
+    "concepts": [
+      "coffee"
+    ],
+    "relevance": {
+      "demo-002": 3
+    }
+  },
+  {
+    "query": "Пицца с друзьями",
+    "category": "food",
+    "concepts": [
+      "pizza"
+    ],
+    "relevance": {
+      "demo-003": 3
+    }
+  },
+  {
+    "query": "Прогулка у реки",
+    "category": "travel",
+    "concepts": [
+      "date",
+      "walk"
+    ],
+    "relevance": {
+      "demo-004": 3
+    }
+  },
+  {
+    "query": "Горный поход",
+    "category": "travel",
+    "concepts": [
+      "hiking"
+    ],
+    "relevance": {
+      "demo-005": 3
+    }
+  },
+  {
+    "query": "Куда сходить с семьёй",
+    "category": "culture",
+    "concepts": [
+      "museum"
+    ],
+    "relevance": {
+      "demo-006": 3,
+      "demo-016": 1
+    }
+  },
+  {
+    "query": "Галерея живописи",
+    "category": "culture",
+    "concepts": [
+      "art"
+    ],
+    "relevance": {
+      "demo-006": 2,
+      "demo-007": 3
+    }
+  },
+  {
+    "query": "Бег на улице",
+    "category": "sport",
+    "concepts": [
+      "fitness"
+    ],
+    "relevance": {
+      "demo-008": 3,
+      "demo-009": 1
+    }
+  },
+  {
+    "query": "Упражнения на растяжку",
+    "category": "sport",
+    "concepts": [
+      "fitness"
+    ],
+    "relevance": {
+      "demo-008": 1,
+      "demo-009": 3
+    }
+  },
+  {
+    "query": "Настольные игры",
+    "category": "entertainment",
+    "concepts": [
+      "games"
+    ],
+    "relevance": {
+      "demo-013": 3
+    }
+  },
+  {
+    "query": "Как настроить монитор",
+    "category": "technology",
+    "concepts": [
+      "computer"
+    ],
+    "relevance": {
+      "demo-010": 1,
+      "demo-011": 3
+    }
+  },
+  {
+    "query": "Урок фотографии",
+    "category": "education",
+    "concepts": [
+      "photography"
+    ],
+    "relevance": {
+      "demo-012": 3
+    }
+  },
+  {
+    "query": "Уход за волосами",
+    "category": "beauty",
+    "concepts": [
+      "hair"
+    ],
+    "relevance": {
+      "demo-014": 3
+    }
+  },
+  {
+    "query": "Книжный магазин",
+    "category": "shopping",
+    "concepts": [
+      "books"
+    ],
+    "relevance": {
+      "demo-015": 3
+    }
+  },
+  {
+    "query": "Гончарный мастер класс",
+    "category": "education",
+    "concepts": [
+      "ceramics"
+    ],
+    "relevance": {
+      "demo-016": 3
+    }
+  },
+  {
+    "query": "Спокойный вечер вдвоем",
+    "category": "food",
+    "concepts": [
+      "date"
+    ],
+    "relevance": {
+      "demo-001": 3,
+      "demo-004": 2,
+      "demo-007": 2
+    }
+  },
+  {
+    "query": "Отдых на природе",
+    "category": "travel",
+    "concepts": [
+      "hiking",
+      "walk"
+    ],
+    "relevance": {
+      "demo-004": 2,
+      "demo-005": 3,
+      "demo-008": 1
+    }
+  },
+  {
+    "query": "Десерты и кафе",
+    "category": "food",
+    "concepts": [
+      "coffee",
+      "cafe"
+    ],
+    "relevance": {
+      "demo-002": 3
+    }
+  },
+  {
+    "query": "Обзор процессора",
+    "category": "technology",
+    "concepts": [
+      "ryzen"
+    ],
+    "relevance": {
+      "demo-010": 3
+    }
+  },
+  {
+    "query": "Компьютер для работы",
+    "category": "technology",
+    "concepts": [
+      "computer"
+    ],
+    "relevance": {
+      "demo-010": 3,
+      "demo-011": 2
+    }
+  },
+  {
+    "query": "Уроки для начинающих",
+    "category": "education",
+    "concepts": [
+      "photography",
+      "ceramics"
+    ],
+    "relevance": {
+      "demo-009": 1,
+      "demo-011": 1,
+      "demo-012": 3,
+      "demo-016": 2
+    }
+  },
+  {
+    "query": "Развлечения для друзей",
+    "category": "entertainment",
+    "concepts": [
+      "games"
+    ],
+    "relevance": {
+      "demo-002": 1,
+      "demo-003": 2,
+      "demo-013": 3
+    }
+  },
+  {
+    "query": "Музей для детей",
+    "category": "culture",
+    "concepts": [
+      "museum"
+    ],
+    "relevance": {
+      "demo-006": 3
+    }
+  },
+  {
+    "query": "Творческий мастер класс",
+    "category": "education",
+    "concepts": [
+      "ceramics"
+    ],
+    "relevance": {
+      "demo-012": 2,
+      "demo-016": 3
+    }
+  }
+]

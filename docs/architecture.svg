@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">Video Retrieval Lab architecture</title>
+<desc id="desc">Video ingestion through external models into PostgreSQL and Qdrant, serving search and recommendations.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#7891ad"/></marker></defs>
+<rect width="1000" height="390" rx="18" fill="#101722"/>
+<g font-family="Arial,sans-serif">
+<text x="30" y="35" fill="#8da7c3" font-size="12" letter-spacing="2">SYSTEM OVERVIEW</text>
+<g fill="#1c2939" stroke="#354b63" stroke-width="1.5">
+<rect x="30" y="65" width="150" height="64" rx="10"/><rect x="222" y="65" width="150" height="64" rx="10"/>
+<rect x="414" y="65" width="170" height="64" rx="10"/><rect x="626" y="65" width="160" height="64" rx="10"/>
+<rect x="222" y="185" width="150" height="64" rx="10"/><rect x="414" y="185" width="170" height="64" rx="10"/>
+<rect x="626" y="185" width="160" height="64" rx="10"/><rect x="828" y="185" width="142" height="64" rx="10"/>
+<rect x="30" y="301" width="150" height="56" rx="10"/>
+</g>
+<g fill="none" stroke="#7891ad" stroke-width="2" marker-end="url(#arrow)">
+<path d="M180 97 H219"/><path d="M372 97 H411"/><path d="M584 97 H623"/>
+<path d="M706 129 V157 H499 V182"/><path d="M706 129 V182"/>
+<path d="M372 217 H411"/><path d="M584 217 H623"/><path d="M786 217 H825"/>
+<path d="M105 301 V273 H899 V252"/><path d="M105 301 V132"/><path d="M899 249 V329 H574"/>
+</g>
+<g fill="#e7f0fa" font-size="16" font-weight="bold" text-anchor="middle">
+<text x="105" y="91">Video input</text><text x="297" y="91">FFmpeg</text><text x="499" y="91">ASR + vision</text><text x="706" y="91">Aggregation</text>
+<text x="297" y="211">User events</text><text x="499" y="211">PostgreSQL</text><text x="706" y="211">Qdrant</text><text x="899" y="211">Retrieval</text>
+<text x="105" y="333">Python API</text>
+</g>
+<g fill="#9db3cb" font-size="12" text-anchor="middle">
+<text x="105" y="111">MP4 + metadata</text><text x="297" y="111">Frames / audio</text><text x="499" y="111">Groq / Gemini</text><text x="706" y="111">JSON + embedding</text>
+<text x="297" y="231">Profile updates</text><text x="499" y="231">Source of truth</text><text x="706" y="231">Vector index</text><text x="899" y="231">Search / feed</text>
+</g>
+<rect x="390" y="301" width="180" height="56" rx="10" fill="#1c2939" stroke="#354b63"/>
+<text x="480" y="334" text-anchor="middle" fill="#72d5c4" font-size="16" font-weight="bold">.NET ranker</text>
+</g></svg>
+

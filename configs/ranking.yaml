@@ -1,0 +1,18 @@
+weights:
+  semantic: 0.35
+  mood: 0.20
+  genre: 0.15
+  tags: 0.10
+  pace: 0.05
+  occasion: 0.05
+  popularity: 0.05
+  freshness: 0.05
+negative_penalty: 0.20
+repetition_penalty: 0.15
+half_life_days: 14
+profile_window_days: 30
+prior_tau: 10
+exploration_fraction: 0.10
+rrf_k: 60
+candidate_limit: 80
+

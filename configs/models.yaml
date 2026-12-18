@@ -1,0 +1,8 @@
+prompt_version: v1
+schema_version: v1
+collection: videos_v1
+feature_dim: 31
+hnsw_m: 16
+hnsw_ef_construct: 100
+hnsw_ef: 64
+

@@ -1,0 +1,6 @@
+version: 1
+categories: [food, travel, sport, beauty, shopping, technology, culture, entertainment, education, other]
+genres: [review, tutorial, promo, vlog, humor, documentary, other]
+moods: [romantic, sad, joyful, calm, energetic, tense, neutral]
+occasions: [solo, couple, friends, family, group, unknown]
+

@@ -1,0 +1,49 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: video
+      POSTGRES_PASSWORD: video
+      POSTGRES_DB: video
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U video"]
+      interval: 3s
+      retries: 20
+  qdrant:
+    image: qdrant/qdrant:v1.14.1
+    ports: ["127.0.0.1:6333:6333"]
+    volumes: ["qdata:/qdrant/storage"]
+  ranker:
+    build: ./ranker
+    restart: on-failure
+  api:
+    build: .
+    restart: on-failure
+    env_file: .env
+    environment:
+      RANKER_URL: http://ranker:8080
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["media:/data"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      qdrant: {condition: service_started}
+      ranker: {condition: service_started}
+    command: ["sh", "-c", "alembic upgrade head && python -m app.seed && uvicorn app.api:app --host 0.0.0.0 --port 8000"]
+  worker:
+    build: .
+    restart: on-failure
+    env_file: .env
+    volumes: ["media:/data"]
+    depends_on:
+      api: {condition: service_started}
+    command: ["python", "-m", "app.worker"]
+volumes:
+  pgdata:
+    name: ${COMPOSE_PROJECT_NAME:-video-recommendation-mvp}-${APP_MODE:-demo}-pgdata
+  qdata:
+    name: ${COMPOSE_PROJECT_NAME:-video-recommendation-mvp}-${APP_MODE:-demo}-qdata
+  media:
+    name: ${COMPOSE_PROJECT_NAME:-video-recommendation-mvp}-${APP_MODE:-demo}-media
+
